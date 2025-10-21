@@ -35,6 +35,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Addition", "Addition\Additi
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tri", "Tri\Tri.csproj", "{1EAA5C5B-BD9B-40A7-B4AF-81D54642A888}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "09 Celsius et Fahrenheit", "09 Celsius et Fahrenheit", "{C39937B7-A829-446B-A619-3F4A05D6574C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CelsiusAndFahreheit", "CelsiusAndFahreheit\CelsiusAndFahreheit.csproj", "{C2659131-ECF1-4FBB-A018-87E46ED5CA88}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -73,6 +77,10 @@ Global
 		{1EAA5C5B-BD9B-40A7-B4AF-81D54642A888}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1EAA5C5B-BD9B-40A7-B4AF-81D54642A888}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1EAA5C5B-BD9B-40A7-B4AF-81D54642A888}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2659131-ECF1-4FBB-A018-87E46ED5CA88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2659131-ECF1-4FBB-A018-87E46ED5CA88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2659131-ECF1-4FBB-A018-87E46ED5CA88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2659131-ECF1-4FBB-A018-87E46ED5CA88}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -86,6 +94,7 @@ Global
 		{88A6D338-E8FD-4EFD-B833-80AF6FD4A6D3} = {DB37883C-7361-407B-A639-C6CE83DA8DFD}
 		{C9219219-D354-4A84-A080-9A574FC09D3D} = {E569AE5A-18CC-4512-8E88-5303D43D9F9D}
 		{1EAA5C5B-BD9B-40A7-B4AF-81D54642A888} = {A1A74425-31EC-498A-8DD5-7EABF98140E3}
+		{C2659131-ECF1-4FBB-A018-87E46ED5CA88} = {C39937B7-A829-446B-A619-3F4A05D6574C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {C9EBCC2A-D648-4564-AF22-2C6C3FAC7315}
